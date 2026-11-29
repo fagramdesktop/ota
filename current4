@@ -5,8 +5,8 @@
       "released": "2006000"
     },
     "stable": {
-      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006001/tmacupd2006001",
-      "released": "2006001"
+      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006002/tmacupd2006002",
+      "released": "2006002"
     }
   },
   "linux": {
@@ -15,8 +15,8 @@
       "released": "2006000"
     },
     "stable": {
-      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006001/tlinuxupd2006001",
-      "released": "2006001"
+      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006002/tlinuxupd2006002",
+      "released": "2006002"
     }
   },
   "mac": {
@@ -25,8 +25,8 @@
       "released": "2006000"
     },
     "stable": {
-      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006001/tmacupd2006001",
-      "released": "2006001"
+      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006002/tmacupd2006002",
+      "released": "2006002"
     }
   },
   "win64": {
@@ -35,8 +35,8 @@
       "released": "2006000"
     },
     "stable": {
-      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006001/tx64upd2006001",
-      "released": "2006001"
+      "link": "https://github.com/fagramdesktop/ota/releases/download/ota-v2006002/tx64upd2006002",
+      "released": "2006002"
     }
   }
 }
